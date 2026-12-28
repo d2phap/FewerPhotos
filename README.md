@@ -6,7 +6,7 @@
 
 # FewerPhotos
 
-**Fewer photos. Same memories.**
+**Keep the memories. Clear the mess.**
 
 Find duplicate photos, choose your best shots, and organize years of pictures by date on **Windows** and **macOS**.
 
