@@ -6,7 +6,7 @@
 
 # FewerPhotos
 
-**Fewer photos. Same memories.**
+**Keep the memories. Clear the mess.**
 
 Find duplicate photos, choose your best shots, and organize years of pictures by date on **Windows** and **macOS**.
 
@@ -22,7 +22,7 @@ Find duplicate photos, choose your best shots, and organize years of pictures by
 
 <sub>Windows 10 build 19041 or later (x64 or ARM64)<br />macOS 14 or later (Apple silicon)</sub>
 
-Use this repository to [report issues with FewerPhotos](https://github.com/d2phap/FewerPhotos/issues) or [read the changelog](CHANGELOG.md).
+Use this repository to [report issues](https://github.com/d2phap/FewerPhotos/issues) with FewerPhotos or [read the changelog](CHANGELOG.md).
 
 </div>
 
