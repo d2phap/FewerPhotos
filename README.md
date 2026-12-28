@@ -12,15 +12,17 @@ Find duplicate photos, choose your best shots, and organize years of pictures by
 
 [imageglass.org/fewerphotos](https://imageglass.org/fewerphotos)
 
-<a href="https://apps.microsoft.com/detail/9N7TLPKTC8TH">
+<a href="https://apps.microsoft.com/detail/9N7TLPKTC8TH?launch=true&cid=fp_github_readme&mode=full">
   <img src=".github/badge-ms-store.svg" width="144" alt="Get FewerPhotos on the Microsoft Store" />
 </a>
 &nbsp;
-<a href="https://apps.apple.com/app/id6824409643">
+<a href="https://apps.apple.com/app/apple-store/id6824409643?pt=128974924&ct=fp_github_readme&mt=8">
   <img src=".github/badge-app-store.svg" width="144" alt="Get FewerPhotos on the Mac App Store" />
 </a>
 
 <sub>Windows 10 build 19041 or later (x64 or ARM64)<br />macOS 14 or later (Apple silicon)</sub>
+
+Use this repository to [report issues with FewerPhotos](https://github.com/d2phap/FewerPhotos/issues).
 
 </div>
 
