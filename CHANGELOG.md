@@ -1,6 +1,6 @@
 # 📝 FewerPhotos Changelog
 
-## v1.2 – New UI & accent colors (Unreleased)
+## v1.2.0.1230 – New UI & accent colors
 
 ### New
 
